@@ -1,0 +1,7 @@
+{
+  "name": "Swahili Transcriber AI",
+  "description": "An advanced AI tool that transcribes Swahili audio with the precision and nuance of a native speaker, powered by Google's Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
